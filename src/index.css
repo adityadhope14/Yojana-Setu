@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  html[lang='mr-IN'] {
+    line-height: 1.6;
+  }
+
+  body {
+    @apply bg-welfare-bg text-slate-900;
+  }
+}
+
+.ai-header-gradient {
+  background: linear-gradient(135deg, #5b5bf0 0%, #8b3dff 100%);
+}

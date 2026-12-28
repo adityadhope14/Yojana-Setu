@@ -1,0 +1,8 @@
+.pglite-data/
+.env
+.env.*
+tests/
+*.log
+.DS_Store
+PROJECT_STATUS.md
+README.md
